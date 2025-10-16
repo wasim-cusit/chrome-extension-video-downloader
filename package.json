@@ -1,0 +1,41 @@
+{
+  "name": "video-downloader-pro-chrome-extension",
+  "version": "1.0.0",
+  "description": "A powerful Chrome extension that can download videos from any website, including support for streaming formats like M3U8 (HLS) and MPD (DASH)",
+  "main": "background.js",
+  "scripts": {
+    "create-icons": "node create-icons.js",
+    "lint": "echo 'No linting configured yet'",
+    "test": "echo 'No tests configured yet'",
+    "build": "echo 'Creating distribution package...' && node build.js"
+  },
+  "keywords": [
+    "chrome-extension",
+    "video-downloader",
+    "m3u8",
+    "hls",
+    "dash",
+    "mpd",
+    "video",
+    "download",
+    "stream-downloader",
+    "youtube",
+    "vimeo"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/video-downloader-pro"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/video-downloader-pro/issues"
+  },
+  "homepage": "https://github.com/yourusername/video-downloader-pro#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
+

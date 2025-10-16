@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Downloader Pro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>📹 Media Downloader Pro</h1>
+                <p class="subtitle">Download videos, images & all media</p>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- Status Section -->
+            <div class="status-section">
+                <div class="status-indicator">
+                    <span id="statusIcon" class="status-icon">🔍</span>
+                    <span id="statusText" class="status-text">Scanning for videos...</span>
+                </div>
+            </div>
+
+            <!-- Media Detection Section -->
+            <div class="video-section">
+                <div class="section-header">
+                    <h2>Detected Media (Videos & Images)</h2>
+                    <span id="videoCount" class="badge">0</span>
+                </div>
+                
+                <div id="videoList" class="video-list">
+                    <!-- Videos will be dynamically added here -->
+                </div>
+
+                <div id="noVideos" class="no-videos">
+                    <span class="empty-icon">🎬</span>
+                    <p>No media detected on this page</p>
+                    <small>Try playing a video or right-click on images</small>
+                </div>
+            </div>
+
+            <!-- URL Download Section -->
+            <div class="url-section">
+                <div class="section-header">
+                    <h2>Direct URL Download</h2>
+                </div>
+                <div class="input-group">
+                    <input type="text" id="directUrl" placeholder="Paste video/image URL here..." />
+                    <button id="downloadUrlBtn" class="btn-primary">
+                        <span>⬇️</span> Download
+                    </button>
+                </div>
+            </div>
+
+            <!-- Advanced Options -->
+            <div class="advanced-section collapsed" id="advancedSection">
+                <button class="advanced-toggle" id="advancedToggle">
+                    <span id="advancedIcon">▶</span> Advanced Options
+                </button>
+                <div class="advanced-content" id="advancedContent">
+                    <div class="option-group">
+                        <label>
+                            <input type="checkbox" id="autoDetect" checked>
+                            <span>Auto-detect all media on page load</span>
+                        </label>
+                    </div>
+                    <div class="option-group">
+                        <label>
+                            <input type="checkbox" id="detectImages" checked>
+                            <span>Detect images (only large images)</span>
+                        </label>
+                    </div>
+                    <div class="option-group">
+                        <label>
+                            <input type="checkbox" id="detectM3U8" checked>
+                            <span>Detect M3U8 streams (HLS)</span>
+                        </label>
+                    </div>
+                    <div class="option-group">
+                        <label>
+                            <input type="checkbox" id="detectMPD" checked>
+                            <span>Detect MPD streams (DASH)</span>
+                        </label>
+                    </div>
+                    <div class="option-group">
+                        <label for="minSize">Minimum video size (MB):</label>
+                        <input type="number" id="minSize" min="0" value="1" step="0.5">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="stats-section">
+                <div class="stat-item">
+                    <span class="stat-label">Total Downloads:</span>
+                    <span id="totalDownloads" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Active Tab:</span>
+                    <span id="activeTab" class="stat-value">-</span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <button id="refreshBtn" class="btn-secondary">
+                <span>🔄</span> Refresh
+            </button>
+            <button id="clearBtn" class="btn-secondary">
+                <span>🗑️</span> Clear
+            </button>
+        </footer>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,55 @@
+# Chrome Extension - Video Downloader
+# .gitignore file
+
+# Node modules (if using any build tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Build files
+dist/
+build/
+*.crx
+*.pem
+*.zip
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Log files
+*.log
+logs/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Package files (if creating distribution)
+*.crx
+*.zip
+key.pem
+
+# Environment files
+.env
+.env.local
+
+# Generated icons (if you want to regenerate them)
+# Uncomment the following if you want to exclude generated PNGs
+# icons/*.png
+
